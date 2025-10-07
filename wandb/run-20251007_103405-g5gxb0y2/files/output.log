@@ -1,0 +1,125 @@
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 4/4 [00:11<00:00,  2.82s/it]
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 120/120 [16:49<00:00,  8.41s/it]
+{'loss': 1.3759, 'learning_rate': 4.166666666666667e-05, 'epoch': 1.6}
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 4/4 [00:03<00:00,  1.06it/s]
+{'eval_fib_loss': 0.8173828125, 'eval_fib_prauc': 0.6359382432473608, 'eval_fib_rocauc': 0.624, 'eval_fib_recall': 0.08, 'eval_fib_precision': 0.8, 'eval_fib_runtime': 5.5686, 'eval_fib_samples_per_second': 17.958, 'eval_fib_steps_per_second': 0.718, 'epoch': 1.6}
+{'loss': 0.7593, 'learning_rate': 3.3333333333333335e-05, 'epoch': 3.2}
+{'eval_fib_loss': 0.6591796875, 'eval_fib_prauc': 0.6611587306623908, 'eval_fib_rocauc': 0.671, 'eval_fib_recall': 0.04, 'eval_fib_precision': 0.6666666666666666, 'eval_fib_runtime': 5.5136, 'eval_fib_samples_per_second': 18.137, 'eval_fib_steps_per_second': 0.725, 'epoch': 3.2}
+{'loss': 0.689, 'learning_rate': 2.5e-05, 'epoch': 4.8}
+{'eval_fib_loss': 0.6455078125, 'eval_fib_prauc': 0.6422008260634929, 'eval_fib_rocauc': 0.6784, 'eval_fib_recall': 0.04, 'eval_fib_precision': 0.6666666666666666, 'eval_fib_runtime': 5.4773, 'eval_fib_samples_per_second': 18.257, 'eval_fib_steps_per_second': 0.73, 'epoch': 4.8}
+{'loss': 0.6806, 'learning_rate': 1.6666666666666667e-05, 'epoch': 6.4}
+{'eval_fib_loss': 0.6416015625, 'eval_fib_prauc': 0.6717094265963954, 'eval_fib_rocauc': 0.6928, 'eval_fib_recall': 0.04, 'eval_fib_precision': 1.0, 'eval_fib_runtime': 5.5424, 'eval_fib_samples_per_second': 18.043, 'eval_fib_steps_per_second': 0.722, 'epoch': 6.4}
+{'loss': 0.6623, 'learning_rate': 8.333333333333334e-06, 'epoch': 8.0}
+{'eval_fib_loss': 0.63134765625, 'eval_fib_prauc': 0.6807369346508342, 'eval_fib_rocauc': 0.7044, 'eval_fib_recall': 0.04, 'eval_fib_precision': 0.6666666666666666, 'eval_fib_runtime': 5.5154, 'eval_fib_samples_per_second': 18.131, 'eval_fib_steps_per_second': 0.725, 'epoch': 8.0}
+{'loss': 0.6521, 'learning_rate': 0.0, 'epoch': 9.6}
+{'eval_fib_loss': 0.62890625, 'eval_fib_prauc': 0.6864294184908337, 'eval_fib_rocauc': 0.707, 'eval_fib_recall': 0.04, 'eval_fib_precision': 0.6666666666666666, 'eval_fib_runtime': 5.5736, 'eval_fib_samples_per_second': 17.942, 'eval_fib_steps_per_second': 0.718, 'epoch': 9.6}
+{'train_runtime': 1009.0048, 'train_samples_per_second': 7.929, 'train_steps_per_second': 0.119, 'train_loss': 0.8032048543294271, 'epoch': 9.6}
+
+--- Running Final Evaluation: FIB-Only (Val Set) ---
+Metrics at various thresholds:
+  Threshold: 0.90 -> Recall: 0.020, Precision: 1.000
+  Threshold: 0.80 -> Recall: 0.040, Precision: 0.667
+  Threshold: 0.70 -> Recall: 0.120, Precision: 0.750
+  Threshold: 0.60 -> Recall: 0.360, Precision: 0.720
+  Threshold: 0.50 -> Recall: 0.680, Precision: 0.708
+
+--- Running Final Evaluation: FIB-Only (Test Set) ---
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 4/4 [00:03<00:00,  1.06it/s]
+Metrics at various thresholds:
+  Threshold: 0.90 -> Recall: 0.000, Precision: 0.000
+  Threshold: 0.80 -> Recall: 0.060, Precision: 1.000
+  Threshold: 0.70 -> Recall: 0.140, Precision: 1.000
+  Threshold: 0.60 -> Recall: 0.340, Precision: 0.810
+  Threshold: 0.50 -> Recall: 0.560, Precision: 0.700
+/home/btech/2022/krish.kahnani22b/miniconda3/envs/neval/lib/python3.10/site-packages/huggingface_hub/file_download.py:945: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+All params: 142,151,731 | Trainable: 3,981,360 (2.80%)
+
+==================================================
+    RUNNING EXPERIMENT: PRE-FINETUNE ON USB, THEN FIB
+==================================================
+
+
+--- STAGE 1: Pre-finetuning on USB ---
+Detected kernel version 4.18.0, which is below the recommended minimum of 5.5.0; this can cause the process to hang. It is recommended to upgrade the kernel to the minimum version or higher.
+                                                                                                                                                                                                                                  
+{'loss': 1.1193, 'learning_rate': 4.5780590717299585e-05, 'epoch': 0.25}
+                                                                                                                                                                                                                                  
+{'eval_usb_loss': 0.83984375, 'eval_usb_prauc': 0.6773290256077334, 'eval_usb_rocauc': 0.7038483194684517, 'eval_usb_recall': 0.27436281859070466, 'eval_usb_precision': 0.7276341948310139, 'eval_usb_runtime': 145.2092, 'eval_usb_samples_per_second': 18.373, 'eval_usb_steps_per_second': 0.578, 'epoch': 0.25}
+{'eval_fib_loss': 1.1171875, 'eval_fib_prauc': 0.6028492151242253, 'eval_fib_rocauc': 0.6078000000000001, 'eval_fib_recall': 0.48, 'eval_fib_precision': 0.5853658536585366, 'eval_fib_runtime': 5.5393, 'eval_fib_samples_per_second': 18.053, 'eval_fib_steps_per_second': 0.722, 'epoch': 0.25}
+{'loss': 0.7141, 'learning_rate': 4.1561181434599153e-05, 'epoch': 0.51}
+{'eval_usb_loss': 0.64697265625, 'eval_usb_prauc': 0.7528889774403, 'eval_usb_rocauc': 0.7602778445859529, 'eval_usb_recall': 0.17616191904047976, 'eval_usb_precision': 0.8608058608058609, 'eval_usb_runtime': 145.0861, 'eval_usb_samples_per_second': 18.389, 'eval_usb_steps_per_second': 0.579, 'epoch': 0.51}
+{'eval_fib_loss': 0.73828125, 'eval_fib_prauc': 0.6320181467853832, 'eval_fib_rocauc': 0.6210000000000001, 'eval_fib_recall': 0.16, 'eval_fib_precision': 0.6666666666666666, 'eval_fib_runtime': 5.4912, 'eval_fib_samples_per_second': 18.211, 'eval_fib_steps_per_second': 0.728, 'epoch': 0.51}
+{'loss': 0.6123, 'learning_rate': 3.7341772151898736e-05, 'epoch': 0.76}
+{'eval_usb_loss': 0.56396484375, 'eval_usb_prauc': 0.8159167612145339, 'eval_usb_rocauc': 0.8120303603820278, 'eval_usb_recall': 0.22863568215892055, 'eval_usb_precision': 0.9442724458204335, 'eval_usb_runtime': 144.9212, 'eval_usb_samples_per_second': 18.41, 'eval_usb_steps_per_second': 0.58, 'epoch': 0.76}
+{'eval_fib_loss': 0.70166015625, 'eval_fib_prauc': 0.6393143758002809, 'eval_fib_rocauc': 0.628, 'eval_fib_recall': 0.12, 'eval_fib_precision': 0.6666666666666666, 'eval_fib_runtime': 5.5253, 'eval_fib_samples_per_second': 18.099, 'eval_fib_steps_per_second': 0.724, 'epoch': 0.76}
+{'loss': 0.5312, 'learning_rate': 3.312236286919831e-05, 'epoch': 1.01}
+{'eval_usb_loss': 0.48388671875, 'eval_usb_prauc': 0.8641434357298137, 'eval_usb_rocauc': 0.8530386231172271, 'eval_usb_recall': 0.38905547226386805, 'eval_usb_precision': 0.9540441176470589, 'eval_usb_runtime': 145.49, 'eval_usb_samples_per_second': 18.338, 'eval_usb_steps_per_second': 0.577, 'epoch': 1.01}
+{'eval_fib_loss': 0.71484375, 'eval_fib_prauc': 0.6497846163838528, 'eval_fib_rocauc': 0.636, 'eval_fib_recall': 0.2, 'eval_fib_precision': 0.7692307692307693, 'eval_fib_runtime': 5.5233, 'eval_fib_samples_per_second': 18.105, 'eval_fib_steps_per_second': 0.724, 'epoch': 1.01}
+{'loss': 0.4758, 'learning_rate': 2.8902953586497894e-05, 'epoch': 1.27}
+{'eval_usb_loss': 0.444091796875, 'eval_usb_prauc': 0.8865891081360672, 'eval_usb_rocauc': 0.8753141232981709, 'eval_usb_recall': 0.5037481259370314, 'eval_usb_precision': 0.9424964936886395, 'eval_usb_runtime': 145.6093, 'eval_usb_samples_per_second': 18.323, 'eval_usb_steps_per_second': 0.577, 'epoch': 1.27}
+{'eval_fib_loss': 0.76123046875, 'eval_fib_prauc': 0.6546246890252515, 'eval_fib_rocauc': 0.6312000000000001, 'eval_fib_recall': 0.36, 'eval_fib_precision': 0.6428571428571429, 'eval_fib_runtime': 5.5362, 'eval_fib_samples_per_second': 18.063, 'eval_fib_steps_per_second': 0.723, 'epoch': 1.27}
+{'loss': 0.4292, 'learning_rate': 2.468354430379747e-05, 'epoch': 1.52}
+{'eval_usb_loss': 0.427734375, 'eval_usb_prauc': 0.9012793087987361, 'eval_usb_rocauc': 0.8909994965036222, 'eval_usb_recall': 0.5179910044977512, 'eval_usb_precision': 0.9491758241758241, 'eval_usb_runtime': 145.3248, 'eval_usb_samples_per_second': 18.359, 'eval_usb_steps_per_second': 0.578, 'epoch': 1.52}
+{'eval_fib_loss': 0.70458984375, 'eval_fib_prauc': 0.6713961373066266, 'eval_fib_rocauc': 0.649, 'eval_fib_recall': 0.28, 'eval_fib_precision': 0.8235294117647058, 'eval_fib_runtime': 5.5322, 'eval_fib_samples_per_second': 18.076, 'eval_fib_steps_per_second': 0.723, 'epoch': 1.52}
+{'loss': 0.4121, 'learning_rate': 2.0464135021097048e-05, 'epoch': 1.77}
+{'eval_usb_loss': 0.413330078125, 'eval_usb_prauc': 0.9097960199279898, 'eval_usb_rocauc': 0.8995724214354591, 'eval_usb_recall': 0.5757121439280359, 'eval_usb_precision': 0.9365853658536586, 'eval_usb_runtime': 145.6618, 'eval_usb_samples_per_second': 18.316, 'eval_usb_steps_per_second': 0.577, 'epoch': 1.77}
+{'eval_fib_loss': 0.69873046875, 'eval_fib_prauc': 0.6864339826109416, 'eval_fib_rocauc': 0.6654, 'eval_fib_recall': 0.28, 'eval_fib_precision': 0.7777777777777778, 'eval_fib_runtime': 5.5456, 'eval_fib_samples_per_second': 18.032, 'eval_fib_steps_per_second': 0.721, 'epoch': 1.77}
+{'loss': 0.3971, 'learning_rate': 1.6244725738396624e-05, 'epoch': 2.03}
+{'eval_usb_loss': 0.415771484375, 'eval_usb_prauc': 0.9147147107473581, 'eval_usb_rocauc': 0.9053238560629729, 'eval_usb_recall': 0.5757121439280359, 'eval_usb_precision': 0.9481481481481482, 'eval_usb_runtime': 145.3192, 'eval_usb_samples_per_second': 18.36, 'eval_usb_steps_per_second': 0.578, 'epoch': 2.03}
+{'eval_fib_loss': 0.67529296875, 'eval_fib_prauc': 0.6979701129747307, 'eval_fib_rocauc': 0.6803999999999999, 'eval_fib_recall': 0.2, 'eval_fib_precision': 0.7692307692307693, 'eval_fib_runtime': 5.5114, 'eval_fib_samples_per_second': 18.144, 'eval_fib_steps_per_second': 0.726, 'epoch': 2.03}
+{'loss': 0.3665, 'learning_rate': 1.2025316455696203e-05, 'epoch': 2.28}
+{'eval_usb_loss': 0.404541015625, 'eval_usb_prauc': 0.9175331081046012, 'eval_usb_rocauc': 0.9086929548718894, 'eval_usb_recall': 0.6146926536731634, 'eval_usb_precision': 0.9436133486766398, 'eval_usb_runtime': 1383.5875, 'eval_usb_samples_per_second': 1.928, 'eval_usb_steps_per_second': 0.061, 'epoch': 2.28}
+{'eval_fib_loss': 0.6630859375, 'eval_fib_prauc': 0.701713207027022, 'eval_fib_rocauc': 0.6954, 'eval_fib_recall': 0.2, 'eval_fib_precision': 0.7692307692307693, 'eval_fib_runtime': 5.5235, 'eval_fib_samples_per_second': 18.104, 'eval_fib_steps_per_second': 0.724, 'epoch': 2.28}
+{'loss': 0.3811, 'learning_rate': 7.805907172995782e-06, 'epoch': 2.53}
+{'eval_usb_loss': 0.412353515625, 'eval_usb_prauc': 0.9196005808996713, 'eval_usb_rocauc': 0.909616499846029, 'eval_usb_recall': 0.5997001499250375, 'eval_usb_precision': 0.9478672985781991, 'eval_usb_runtime': 145.1297, 'eval_usb_samples_per_second': 18.384, 'eval_usb_steps_per_second': 0.579, 'epoch': 2.53}
+{'eval_fib_loss': 0.66796875, 'eval_fib_prauc': 0.7032487459346559, 'eval_fib_rocauc': 0.6866, 'eval_fib_recall': 0.22, 'eval_fib_precision': 0.7857142857142857, 'eval_fib_runtime': 5.561, 'eval_fib_samples_per_second': 17.982, 'eval_fib_steps_per_second': 0.719, 'epoch': 2.53}
+{'loss': 0.3557, 'learning_rate': 3.5864978902953588e-06, 'epoch': 2.78}
+{'eval_usb_loss': 0.405029296875, 'eval_usb_prauc': 0.9203002364840189, 'eval_usb_rocauc': 0.9102509277595086, 'eval_usb_recall': 0.623688155922039, 'eval_usb_precision': 0.9401129943502825, 'eval_usb_runtime': 145.0716, 'eval_usb_samples_per_second': 18.391, 'eval_usb_steps_per_second': 0.579, 'epoch': 2.78}
+{'eval_fib_loss': 0.6796875, 'eval_fib_prauc': 0.7023241682560175, 'eval_fib_rocauc': 0.6872, 'eval_fib_recall': 0.26, 'eval_fib_precision': 0.8125, 'eval_fib_runtime': 5.5367, 'eval_fib_samples_per_second': 18.061, 'eval_fib_steps_per_second': 0.722, 'epoch': 2.78}
+{'train_runtime': 4820.8986, 'train_samples_per_second': 3.143, 'train_steps_per_second': 0.049, 'train_loss': 0.5177500921965651, 'epoch': 3.0}
+
+--- Finished Pre-finetuning on USB. Evaluating intermediate model... ---
+
+--- Running Final Evaluation: After USB Pre-training (FIB Val Set) ---
+Metrics at various thresholds:
+  Threshold: 0.90 -> Recall: 0.120, Precision: 0.750
+  Threshold: 0.80 -> Recall: 0.280, Precision: 0.824
+  Threshold: 0.70 -> Recall: 0.520, Precision: 0.722
+  Threshold: 0.60 -> Recall: 0.660, Precision: 0.623
+  Threshold: 0.50 -> Recall: 0.760, Precision: 0.603
+
+--- STAGE 2: Finetuning on FIB ---
+Detected kernel version 4.18.0, which is below the recommended minimum of 5.5.0; this can cause the process to hang. It is recommended to upgrade the kernel to the minimum version or higher.
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 120/120 [16:47<00:00,  8.40s/it]
+{'loss': 0.6749, 'learning_rate': 4.166666666666667e-05, 'epoch': 1.6}
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 4/4 [00:03<00:00,  1.05it/s]
+{'eval_fib_loss': 0.591796875, 'eval_fib_prauc': 0.7245884064897743, 'eval_fib_rocauc': 0.7618, 'eval_fib_recall': 0.22, 'eval_fib_precision': 0.8461538461538461, 'eval_fib_runtime': 5.5044, 'eval_fib_samples_per_second': 18.167, 'eval_fib_steps_per_second': 0.727, 'epoch': 1.6}
+{'loss': 0.603, 'learning_rate': 3.3333333333333335e-05, 'epoch': 3.2}
+{'eval_fib_loss': 0.52685546875, 'eval_fib_prauc': 0.8087940867295114, 'eval_fib_rocauc': 0.8194, 'eval_fib_recall': 0.38, 'eval_fib_precision': 0.8636363636363636, 'eval_fib_runtime': 5.5269, 'eval_fib_samples_per_second': 18.093, 'eval_fib_steps_per_second': 0.724, 'epoch': 3.2}
+{'loss': 0.5068, 'learning_rate': 2.5e-05, 'epoch': 4.8}
+{'eval_fib_loss': 0.495849609375, 'eval_fib_prauc': 0.8473079562209207, 'eval_fib_rocauc': 0.8423999999999999, 'eval_fib_recall': 0.46, 'eval_fib_precision': 0.92, 'eval_fib_runtime': 5.5324, 'eval_fib_samples_per_second': 18.076, 'eval_fib_steps_per_second': 0.723, 'epoch': 4.8}
+{'loss': 0.4524, 'learning_rate': 1.6666666666666667e-05, 'epoch': 6.4}
+{'eval_fib_loss': 0.5087890625, 'eval_fib_prauc': 0.8589729318260131, 'eval_fib_rocauc': 0.8512000000000001, 'eval_fib_recall': 0.44, 'eval_fib_precision': 0.9166666666666666, 'eval_fib_runtime': 5.5213, 'eval_fib_samples_per_second': 18.112, 'eval_fib_steps_per_second': 0.724, 'epoch': 6.4}
+{'loss': 0.4485, 'learning_rate': 8.333333333333334e-06, 'epoch': 8.0}
+{'eval_fib_loss': 0.47802734375, 'eval_fib_prauc': 0.8742723994936092, 'eval_fib_rocauc': 0.862, 'eval_fib_recall': 0.56, 'eval_fib_precision': 0.9333333333333333, 'eval_fib_runtime': 5.3711, 'eval_fib_samples_per_second': 18.618, 'eval_fib_steps_per_second': 0.745, 'epoch': 8.0}
+{'loss': 0.4136, 'learning_rate': 0.0, 'epoch': 9.6}
+{'eval_fib_loss': 0.478515625, 'eval_fib_prauc': 0.8733010284426489, 'eval_fib_rocauc': 0.8628, 'eval_fib_recall': 0.56, 'eval_fib_precision': 0.9333333333333333, 'eval_fib_runtime': 5.5434, 'eval_fib_samples_per_second': 18.039, 'eval_fib_steps_per_second': 0.722, 'epoch': 9.6}
+{'train_runtime': 1007.683, 'train_samples_per_second': 7.939, 'train_steps_per_second': 0.119, 'train_loss': 0.5165199279785156, 'epoch': 9.6}
+
+--- Running Final Evaluation: USB+FIB (Val Set) ---
+Metrics at various thresholds:
+  Threshold: 0.90 -> Recall: 0.420, Precision: 0.955
+  Threshold: 0.80 -> Recall: 0.560, Precision: 0.933
+  Threshold: 0.70 -> Recall: 0.600, Precision: 0.909
+  Threshold: 0.60 -> Recall: 0.720, Precision: 0.800
+  Threshold: 0.50 -> Recall: 0.720, Precision: 0.766
+
+--- Running Final Evaluation: USB+FIB (Test Set) ---
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 4/4 [00:03<00:00,  1.06it/s]
+Metrics at various thresholds:
+  Threshold: 0.90 -> Recall: 0.360, Precision: 0.947
+  Threshold: 0.80 -> Recall: 0.440, Precision: 0.880
+  Threshold: 0.70 -> Recall: 0.620, Precision: 0.912
+  Threshold: 0.60 -> Recall: 0.720, Precision: 0.878
+  Threshold: 0.50 -> Recall: 0.780, Precision: 0.830

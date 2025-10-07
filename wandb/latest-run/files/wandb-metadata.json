@@ -1,0 +1,82 @@
+{
+  "os":  "Linux-4.18.0-553.62.1.el8_10.x86_64-x86_64-with-glibc2.28",
+  "python":  "CPython 3.10.18",
+  "startedAt":  "2025-10-07T05:04:05.790493Z",
+  "args":  [
+    "--experiment",
+    "all"
+  ],
+  "program":  "/home/btech/2022/krish.kahnani22b/hall/main.py",
+  "codePath":  "main.py",
+  "codePathLocal":  "main.py",
+  "email":  "krish27n@gmail.com",
+  "root":  "/home/btech/2022/krish.kahnani22b/hall",
+  "host":  "localhost.localdomain",
+  "executable":  "/home/btech/2022/krish.kahnani22b/miniconda3/envs/neval/bin/python",
+  "cpu_count":  32,
+  "cpu_count_logical":  64,
+  "gpu":  "Tesla V100-PCIE-32GB",
+  "gpu_count":  7,
+  "disk":  {
+    "/":  {
+      "total":  "366818209792",
+      "used":  "33893904384"
+    }
+  },
+  "memory":  {
+    "total":  "540127592448"
+  },
+  "gpu_nvidia":  [
+    {
+      "name":  "Tesla V100-PCIE-32GB",
+      "memoryTotal":  "34359738368",
+      "cudaCores":  5120,
+      "architecture":  "Volta",
+      "uuid":  "GPU-b8bcb630-be30-84ed-b323-b01becf8b85d"
+    },
+    {
+      "name":  "Tesla V100-PCIE-32GB",
+      "memoryTotal":  "34359738368",
+      "cudaCores":  5120,
+      "architecture":  "Volta",
+      "uuid":  "GPU-d4647003-412a-fe2a-6c28-5482df6af5c7"
+    },
+    {
+      "name":  "Tesla V100-PCIE-32GB",
+      "memoryTotal":  "34359738368",
+      "cudaCores":  5120,
+      "architecture":  "Volta",
+      "uuid":  "GPU-4de2e5d4-d8af-869d-e04d-aa894d225d11"
+    },
+    {
+      "name":  "NVIDIA A100-PCIE-40GB",
+      "memoryTotal":  "42949672960",
+      "cudaCores":  6912,
+      "architecture":  "Ampere",
+      "uuid":  "GPU-3c93ffc9-8045-6b22-2a29-9172f362be64"
+    },
+    {
+      "name":  "NVIDIA A100-PCIE-40GB",
+      "memoryTotal":  "42949672960",
+      "cudaCores":  6912,
+      "architecture":  "Ampere",
+      "uuid":  "GPU-1d307195-82ad-5fac-b429-31d616e630ea"
+    },
+    {
+      "name":  "NVIDIA A100-PCIE-40GB",
+      "memoryTotal":  "42949672960",
+      "cudaCores":  6912,
+      "architecture":  "Ampere",
+      "uuid":  "GPU-ed593958-3b42-d47d-9dd3-c765d493335b"
+    },
+    {
+      "name":  "NVIDIA A100-PCIE-40GB",
+      "memoryTotal":  "42949672960",
+      "cudaCores":  6912,
+      "architecture":  "Ampere",
+      "uuid":  "GPU-efd69ef4-5005-1134-f473-cf4033be21b8"
+    }
+  ],
+  "cudaVersion":  "12.8",
+  "writerId":  "mwexzaepoenef3npg7mi7zcj6x5hzi02"
+}
